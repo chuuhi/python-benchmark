@@ -40,50 +40,69 @@
 
 '''TUPLES'''
 
-# Create a tuple and assign it to a variable
-my_tuple = (6, 7, 8, 9)
+# # Create a tuple and assign it to a variable
+# my_tuple = (6, 7, 8, 9)
 
-# Find the length of the tuple
-print(len(my_tuple))
+# # Find the length of the tuple
+# print(len(my_tuple))
 
-# Find the value of an item in the tuple a specific index
-print(my_tuple[2])
+# # Find the value of an item in the tuple a specific index
+# print(my_tuple[2])
 
-# Check whether an item is in the tuple
-if 7 in my_tuple:
-    print(True)
-else:
-    print(False)
+# # Check whether an item is in the tuple
+# if 7 in my_tuple:
+#     print(True)
+# else:
+#     print(False)
 
-# Iterate over the tuple using range, printing out each element and the index
-for i in range(len(my_tuple)):
-    print(my_tuple[i], i)
+# # Iterate over the tuple using range, printing out each element and the index
+# for i in range(len(my_tuple)):
+#     print(my_tuple[i], i)
 
-# Iterate over the tuple without using range, printing out each element
-for num in my_tuple:
-    print(num)
+# # Iterate over the tuple without using range, printing out each element
+# for num in my_tuple:
+#     print(num)
 
 '''STRINGS'''
 
 # Create a string and assign it to a variable
+my_string = "hello"
 
 # Find the length of the string
+print(len(my_string))
 
 # Find the value of an character in the string a specific index
+print(my_string[3])
 
 # Check whether an item is in the string
+if "f" in my_string:
+    print(True)
+else:
+    print(False)
 
 # Concatenate (add) two strings together
+new_string = my_string + " world"
+print(new_string)
 
 # Create an f-string
+my_f_string = f"I know how to print {new_string}!"
+print(my_f_string)
 
 # Split a string using .split
+my_string = " this string is spaced out "
+split_string = my_string.split()
+print(split_string)
 
 # Join a list of strings using .join
+print(" ".join(split_string))
 
 # Iterate over the string using range, printing out each character and the index
+for i in range(len(my_string)):
+    print(my_string[i], i)
 
 # Iterate over the string without using range, printing out each character
+for char in my_string:
+    print(char)
 
 '''DICTIONARIES'''
 
