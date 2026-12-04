@@ -65,60 +65,77 @@
 
 '''STRINGS'''
 
-# Create a string and assign it to a variable
-my_string = "hello"
+# # Create a string and assign it to a variable
+# my_string = "hello"
 
-# Find the length of the string
-print(len(my_string))
+# # Find the length of the string
+# print(len(my_string))
 
-# Find the value of an character in the string a specific index
-print(my_string[3])
+# # Find the value of an character in the string a specific index
+# print(my_string[3])
 
-# Check whether an item is in the string
-if "f" in my_string:
-    print(True)
-else:
-    print(False)
+# # Check whether an item is in the string
+# if "f" in my_string:
+#     print(True)
+# else:
+#     print(False)
 
-# Concatenate (add) two strings together
-new_string = my_string + " world"
-print(new_string)
+# # Concatenate (add) two strings together
+# new_string = my_string + " world"
+# print(new_string)
 
-# Create an f-string
-my_f_string = f"I know how to print {new_string}!"
-print(my_f_string)
+# # Create an f-string
+# my_f_string = f"I know how to print {new_string}!"
+# print(my_f_string)
 
-# Split a string using .split
-my_string = " this string is spaced out "
-split_string = my_string.split()
-print(split_string)
+# # Split a string using .split
+# my_string = " this string is spaced out "
+# split_string = my_string.split()
+# print(split_string)
 
-# Join a list of strings using .join
-print(" ".join(split_string))
+# # Join a list of strings using .join
+# print(" ".join(split_string))
 
-# Iterate over the string using range, printing out each character and the index
-for i in range(len(my_string)):
-    print(my_string[i], i)
+# # Iterate over the string using range, printing out each character and the index
+# for i in range(len(my_string)):
+#     print(my_string[i], i)
 
-# Iterate over the string without using range, printing out each character
-for char in my_string:
-    print(char)
+# # Iterate over the string without using range, printing out each character
+# for char in my_string:
+#     print(char)
 
 '''DICTIONARIES'''
 
 # Create a dictionary and assign it to a variable
+my_dict = {
+    "cats": 1,
+    "dogs": 2,
+    }
 
 # Find the length of the dictionary
+print(len(my_dict))
 
 # Add a new key/value pair
+my_dict["rabbits"] = 0
+print(my_dict)
 
 # Replace value for a given key
+my_dict["rabbits"] = 3
+print(my_dict)
 
 # Check whether a key is in the dictionary
+if "dogs" in my_dict:
+    print(True)
+else:
+    print(False)
 
 # Iterate over keys, printing each key
+for animal in my_dict:
+    print(animal)
 
 # Iterate over over key/value pairs using .items(), printing each key and value
+for key, value in my_dict.items():
+    print(key, value)
 
 '''SETS'''
 
