@@ -1,56 +1,67 @@
-# Beneath each comment write the code and print out the result to check it works
+# # Beneath each comment write the code and print out the result to check it works
 
-'''LISTS'''
+# '''LISTS'''
 
-# Create a list and assign it to a variable
-my_list = [5, 4, 3, 2, 1]
+# # Create a list and assign it to a variable
+# my_list = [5, 4, 3, 2, 1]
 
-# Find the length of the list
-print(len(my_list))
+# # Find the length of the list
+# print(len(my_list))
 
-# Append an item to the list
-my_list.append(0)
-print(my_list)
-print(len(my_list))
+# # Append an item to the list
+# my_list.append(0)
+# print(my_list)
+# print(len(my_list))
 
-# Find the value of an item in the list a specific index
-print(my_list[-1])
+# # Find the value of an item in the list a specific index
+# print(my_list[-1])
 
-# Set the value of an item at a specific index
-my_list[-1] = 6
-print(my_list)
+# # Set the value of an item at a specific index
+# my_list[-1] = 6
+# print(my_list)
 
-# Check whether an item is in the list
-if 7 in my_list:
-    print(True)
-else:
-    print(False)
+# # Check whether an item is in the list
+# if 7 in my_list:
+#     print(True)
+# else:
+#     print(False)
 
-# Sort the list
-my_list.sort()
-print(my_list)
+# # Sort the list
+# my_list.sort()
+# print(my_list)
 
-# Iterate over the list using range, printing out each element and the index
-for i in range(len(my_list)):
-    print(my_list[i], i)
+# # Iterate over the list using range, printing out each element and the index
+# for i in range(len(my_list)):
+#     print(my_list[i], i)
 
-# Iterate over the list without using range, printing out each element
-for num in my_list:
-    print(num)
+# # Iterate over the list without using range, printing out each element
+# for num in my_list:
+#     print(num)
 
 '''TUPLES'''
 
 # Create a tuple and assign it to a variable
+my_tuple = (6, 7, 8, 9)
 
 # Find the length of the tuple
+print(len(my_tuple))
 
 # Find the value of an item in the tuple a specific index
+print(my_tuple[2])
 
 # Check whether an item is in the tuple
+if 7 in my_tuple:
+    print(True)
+else:
+    print(False)
 
 # Iterate over the tuple using range, printing out each element and the index
+for i in range(len(my_tuple)):
+    print(my_tuple[i], i)
 
 # Iterate over the tuple without using range, printing out each element
+for num in my_tuple:
+    print(num)
 
 '''STRINGS'''
 
