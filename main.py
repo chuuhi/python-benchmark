@@ -106,50 +106,62 @@
 
 '''DICTIONARIES'''
 
-# Create a dictionary and assign it to a variable
-my_dict = {
-    "cats": 1,
-    "dogs": 2,
-    }
+# # Create a dictionary and assign it to a variable
+# my_dict = {
+#     "cats": 1,
+#     "dogs": 2,
+#     }
 
-# Find the length of the dictionary
-print(len(my_dict))
+# # Find the length of the dictionary
+# print(len(my_dict))
 
-# Add a new key/value pair
-my_dict["rabbits"] = 0
-print(my_dict)
+# # Add a new key/value pair
+# my_dict["rabbits"] = 0
+# print(my_dict)
 
-# Replace value for a given key
-my_dict["rabbits"] = 3
-print(my_dict)
+# # Replace value for a given key
+# my_dict["rabbits"] = 3
+# print(my_dict)
 
-# Check whether a key is in the dictionary
-if "dogs" in my_dict:
-    print(True)
-else:
-    print(False)
+# # Check whether a key is in the dictionary
+# if "dogs" in my_dict:
+#     print(True)
+# else:
+#     print(False)
 
-# Iterate over keys, printing each key
-for animal in my_dict:
-    print(animal)
+# # Iterate over keys, printing each key
+# for animal in my_dict:
+#     print(animal)
 
-# Iterate over over key/value pairs using .items(), printing each key and value
-for key, value in my_dict.items():
-    print(key, value)
+# # Iterate over over key/value pairs using .items(), printing each key and value
+# for key, value in my_dict.items():
+#     print(key, value)
 
 '''SETS'''
 
 # Create a set and assign it to a variable
+my_set = {1, 2, 3}
 
 # Find the length of the set
+print(len(my_set))
 
 # Add a new element
+my_set.add(4)
+print(my_set)
 
 # Remove an element
+my_set.discard(4)
+print(my_set)
 
 # Check whether a element is in the set
+if 2 in my_set:
+    print(True)
+else:
+    print(False)
 
 # Iterate over elements, printing each one out
+for num in my_set:
+    print(num)
 
 '''NUMBERS'''
 
