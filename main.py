@@ -213,27 +213,44 @@
 
 '''LOOPS'''
 
-# Write a while loop
-i = 1
-while i < 6:
-    print(i)
-    i += 1
+# # Write a while loop
+# i = 1
+# while i < 6:
+#     print(i)
+#     i += 1
 
-# Write a for loop that loops a set number of times (e.g. 10 times)
-for i in range(1, 11):
-    print(i)
+# # Write a for loop that loops a set number of times (e.g. 10 times)
+# for i in range(1, 11):
+#     print(i)
 
 '''CONDITIONALS'''
 
 # Write an if/elif/else statement
+num = 5
+
+if num == 5:
+    print(True)
+elif num != 5:
+    print(False)
+else:
+    print("IDK")
+
 
 # Write conditionals for the following operators:
 # ==
 # !=
 # <
+if num < 5:
+    print("less than 5")
 # >
+if num > 5:
+    print("greater than 5")
 # <=
+if num <= 5:
+    print("less than or equal to 5")
 # >=
+if num >= 5:
+    print("greater than or equal to 5")
 
 '''NESTED DATA'''
 
