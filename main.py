@@ -191,31 +191,37 @@
 
 '''FUNCTIONS'''
 
-# Write a function that takes no arguments and call it
-def hello_world():
-    return "hello world!"
+# # Write a function that takes no arguments and call it
+# def hello_world():
+#     return "hello world!"
 
-print(hello_world())
+# print(hello_world())
 
-# Write a function that takes one or more arguments and call it
-def hello_name(name):
-    return f"hello {name}!"
+# # Write a function that takes one or more arguments and call it
+# def hello_name(name):
+#     return f"hello {name}!"
 
-print(hello_name("snoopy"))
+# print(hello_name("snoopy"))
 
-# Write a function that returns a value. Call the function and store the return value in a variable
-def returns_value():
-    return "a value"
+# # Write a function that returns a value. Call the function and store the return value in a variable
+# def returns_value():
+#     return "a value"
 
-value = returns_value()
+# value = returns_value()
 
-print(value)
+# print(value)
 
 '''LOOPS'''
 
 # Write a while loop
+i = 1
+while i < 6:
+    print(i)
+    i += 1
 
 # Write a for loop that loops a set number of times (e.g. 10 times)
+for i in range(1, 11):
+    print(i)
 
 '''CONDITIONALS'''
 
