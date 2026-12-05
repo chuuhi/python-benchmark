@@ -139,43 +139,54 @@
 
 '''SETS'''
 
-# Create a set and assign it to a variable
-my_set = {1, 2, 3}
+# # Create a set and assign it to a variable
+# my_set = {1, 2, 3}
 
-# Find the length of the set
-print(len(my_set))
+# # Find the length of the set
+# print(len(my_set))
 
-# Add a new element
-my_set.add(4)
-print(my_set)
+# # Add a new element
+# my_set.add(4)
+# print(my_set)
 
-# Remove an element
-my_set.discard(4)
-print(my_set)
+# # Remove an element
+# my_set.discard(4)
+# print(my_set)
 
-# Check whether a element is in the set
-if 2 in my_set:
-    print(True)
-else:
-    print(False)
+# # Check whether a element is in the set
+# if 2 in my_set:
+#     print(True)
+# else:
+#     print(False)
 
-# Iterate over elements, printing each one out
-for num in my_set:
-    print(num)
+# # Iterate over elements, printing each one out
+# for num in my_set:
+#     print(num)
 
 '''NUMBERS'''
 
 # Add / subtract / multiply 2 numbers
+print(1 + 1)
+print(1 - 1)
+print(2 * 2)
 
 # Divide two numbers using normal (float) division
+print(2 / 2)
 
 # Divide two numbers using integer division
+print (2 // 2)
 
 # Find the modulo (remainder) of two numbers
+print(5 % 2)
 
 # Check whether a number is even/odd
+if 5 % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
 
 # Round a float down to an int
+print(int(2.9))
 
 
 '''FUNCTIONS'''
