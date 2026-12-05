@@ -165,37 +165,51 @@
 
 '''NUMBERS'''
 
-# Add / subtract / multiply 2 numbers
-print(1 + 1)
-print(1 - 1)
-print(2 * 2)
+# # Add / subtract / multiply 2 numbers
+# print(1 + 1)
+# print(1 - 1)
+# print(2 * 2)
 
-# Divide two numbers using normal (float) division
-print(2 / 2)
+# # Divide two numbers using normal (float) division
+# print(2 / 2)
 
-# Divide two numbers using integer division
-print (2 // 2)
+# # Divide two numbers using integer division
+# print (2 // 2)
 
-# Find the modulo (remainder) of two numbers
-print(5 % 2)
+# # Find the modulo (remainder) of two numbers
+# print(5 % 2)
 
-# Check whether a number is even/odd
-if 5 % 2 == 0:
-    print("Even")
-else:
-    print("Odd")
+# # Check whether a number is even/odd
+# if 5 % 2 == 0:
+#     print("Even")
+# else:
+#     print("Odd")
 
-# Round a float down to an int
-print(int(2.9))
+# # Round a float down to an int
+# print(int(2.9))
 
 
 '''FUNCTIONS'''
 
 # Write a function that takes no arguments and call it
+def hello_world():
+    return "hello world!"
+
+print(hello_world())
 
 # Write a function that takes one or more arguments and call it
+def hello_name(name):
+    return f"hello {name}!"
+
+print(hello_name("snoopy"))
 
 # Write a function that returns a value. Call the function and store the return value in a variable
+def returns_value():
+    return "a value"
+
+value = returns_value()
+
+print(value)
 
 '''LOOPS'''
 
